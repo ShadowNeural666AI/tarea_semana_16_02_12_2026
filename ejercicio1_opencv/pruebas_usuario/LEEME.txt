@@ -1,0 +1,21 @@
+CARPETA DE PRUEBAS DEL USUARIO - INSPECTOR LAB
+Usa el boton [Cargar Imagen...] en la aplicacion para probar estas fotografias:
+
+- prueba_01_frontal_mixta.png: P01=OCUPADO, P02=OCUPADO, P03=LIBRE, P04=MANTENIMIENTO (iluminacion=normal)
+- prueba_02_oblicua_izquierda.png: P01=LIBRE, P02=MANTENIMIENTO, P03=OCUPADO, P04=LIBRE (iluminacion=normal)
+- prueba_03_oblicua_derecha_vacia.png: P01=MANTENIMIENTO, P02=SIN SEÑAL, P03=LIBRE, P04=OCUPADO (iluminacion=leve_gradiente)
+- prueba_04_baja_iluminacion.png: P01=LIBRE, P02=LIBRE, P03=SIN SEÑAL, P04=MANTENIMIENTO (iluminacion=oscura)
+- prueba_05_luz_calida_reflejo.png: P01=MANTENIMIENTO, P02=OCUPADO, P03=LIBRE, P04=OCUPADO (iluminacion=calida_brillo)
+- prueba_06_sombra_oblicua_vacia.png: P01=SIN SEÑAL, P02=OCUPADO, P03=MANTENIMIENTO, P04=LIBRE (iluminacion=fria_contraste)
+- prueba_07_todos_libres.png: P01=LIBRE, P02=LIBRE, P03=LIBRE, P04=LIBRE (iluminacion=normal)
+- prueba_08_todos_ocupados.png: P01=OCUPADO, P02=OCUPADO, P03=OCUPADO, P04=OCUPADO (iluminacion=normal)
+- prueba_09_todos_mantenimiento.png: P01=MANTENIMIENTO, P02=MANTENIMIENTO, P03=MANTENIMIENTO, P04=MANTENIMIENTO (iluminacion=leve_gradiente)
+- prueba_10_todos_sin_senal.png: P01=SIN SEÑAL, P02=SIN SEÑAL, P03=SIN SEÑAL, P04=SIN SEÑAL (iluminacion=normal)
+- prueba_11_dos_vacias_frontal.png: P01=SIN SEÑAL, P02=LIBRE, P03=SIN SEÑAL, P04=OCUPADO (iluminacion=normal)
+- prueba_12_tres_vacias_oblicua.png: P01=SIN SEÑAL, P02=SIN SEÑAL, P03=MANTENIMIENTO, P04=SIN SEÑAL (iluminacion=normal)
+- prueba_13_oblicua_extrema_der.png: P01=OCUPADO, P02=LIBRE, P03=MANTENIMIENTO, P04=LIBRE (iluminacion=normal)
+- prueba_14_oblicua_picado_fuerte.png: P01=LIBRE, P02=OCUPADO, P03=SIN SEÑAL, P04=MANTENIMIENTO (iluminacion=leve_gradiente)
+- prueba_15_oblicua_rotada_izq.png: P01=MANTENIMIENTO, P02=OCUPADO, P03=OCUPADO, P04=LIBRE (iluminacion=normal)
+- prueba_16_sombra_diagonal_oblicua.png: P01=LIBRE, P02=MANTENIMIENTO, P03=OCUPADO, P04=SIN SEÑAL (iluminacion=sombra_diagonal)
+- prueba_17_calida_oblicua_mixta.png: P01=OCUPADO, P02=MANTENIMIENTO, P03=LIBRE, P04=OCUPADO (iluminacion=calida_brillo)
+- prueba_18_compresion_jpg_oscura.jpg: P01=MANTENIMIENTO, P02=LIBRE, P03=OCUPADO, P04=MANTENIMIENTO (iluminacion=oscura)

@@ -1,0 +1,10 @@
+{
+  "parametros_totales": 2607,
+  "ventanas_entrenamiento_sesion1": 90,
+  "ventanas_validacion_sesion2": 90,
+  "epocas_ejecutadas": 49,
+  "exactitud_train_pct": 100.0,
+  "exactitud_val_pct": 100.0,
+  "perdida_train": 0.0052,
+  "perdida_val": 0.0278
+}

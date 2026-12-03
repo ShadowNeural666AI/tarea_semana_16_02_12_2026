@@ -1,0 +1,28 @@
+====================================================================
+EVALUACION EXPERIMENTAL - TINYML MOTION LAB (DATOS SIMULADOS)
+====================================================================
+Equipo de medicion (PC): Windows 11 (AMD64) | CPU: Intel64 Family 6 Model 158 Stepping 9, GenuineIntel | Python 3.14.7
+ADVERTENCIA: Los tiempos de inferencia corresponden a la CPU de esta
+computadora (interprete TFLite XNNPACK) y NO al microcontrolador nRF52840.
+
+Conjunto evaluado: Sesion 3 reservada (90 ventanas = 30 por clase)
+Exactitud global: 100.00% (90/90)
+Latencia media por ventana (PC): 0.0233 ms
+Latencia mediana por ventana (PC): 0.0190 ms
+Latencia p95 por ventana (PC): 0.0256 ms
+
+Informe de clasificacion por clase:
+                       precision    recall  f1-score   support
+
+    REPOSO HORIZONTAL     1.0000    1.0000    1.0000        30
+INCLINACIÓN SOSTENIDA     1.0000    1.0000    1.0000        30
+           OSCILACIÓN     1.0000    1.0000    1.0000        30
+
+             accuracy                         1.0000        90
+            macro avg     1.0000    1.0000    1.0000        90
+         weighted avg     1.0000    1.0000    1.0000        90
+
+Matriz de confusion (filas = real, columnas = predicha):
+[[30  0  0]
+ [ 0 30  0]
+ [ 0  0 30]]

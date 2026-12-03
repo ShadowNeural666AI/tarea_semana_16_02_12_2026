@@ -1,0 +1,45 @@
+{
+  "equipo_medicion": "Windows 11 (AMD64) | CPU: Intel64 Family 6 Model 158 Stepping 9, GenuineIntel | Python 3.14.7",
+  "ventanas_prueba": 90,
+  "exactitud_global_pct": 100.0,
+  "latencia_media_pc_ms": 0.0233,
+  "latencia_mediana_pc_ms": 0.019,
+  "latencia_p95_pc_ms": 0.0256,
+  "matriz_confusion": [
+    [
+      30,
+      0,
+      0
+    ],
+    [
+      0,
+      30,
+      0
+    ],
+    [
+      0,
+      0,
+      30
+    ]
+  ],
+  "reporte_clases": {
+    "REPOSO HORIZONTAL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 30
+    },
+    "INCLINACIÓN SOSTENIDA": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 30
+    },
+    "OSCILACIÓN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 30
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "tamano_tflite_bytes": 8768,
+  "tamano_tflite_kib": 8.56,
+  "muestras_calibracion": 60,
+  "verificacion_int8_aciertos": 90,
+  "verificacion_int8_total": 90,
+  "verificacion_int8_pct": 100.0,
+  "input_dtype": "int8",
+  "input_shape": [
+    1,
+    100,
+    1,
+    3
+  ],
+  "input_scale": 0.008878587745130062,
+  "input_zero_point": -34,
+  "output_dtype": "int8",
+  "output_shape": [
+    1,
+    3
+  ],
+  "output_scale": 0.00390625,
+  "output_zero_point": -128
+}

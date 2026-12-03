@@ -1,0 +1,36 @@
+[theme]
+base = "dark"
+primaryColor = "#7c3aed"
+backgroundColor = "#060913"
+secondaryBackgroundColor = "#0d1629"
+textColor = "#e2e8f0"
+linkColor = "#38bdf8"
+borderColor = "#1e293b"
+codeBackgroundColor = "#0b1120"
+codeTextColor = "#38bdf8"
+greenColor = "#22c55e"
+blueColor = "#38bdf8"
+violetColor = "#8b5cf6"
+orangeColor = "#f59e0b"
+redColor = "#ef4444"
+chartCategoricalColors = ["#38bdf8", "#8b5cf6", "#22c55e", "#f59e0b", "#ef4444", "#a855f7", "#64748b"]
+dataframeHeaderBackgroundColor = "#111c33"
+dataframeHeaderTextColor = "#e2e8f0"
+dataframeBorderColor = "#1e293b"
+baseRadius = "8px"
+buttonRadius = "8px"
+paddingTop = "1rem"
+paddingBottom = "2rem"
+
+[theme.sidebar]
+backgroundColor = "#090f1e"
+secondaryBackgroundColor = "#111b33"
+textColor = "#e2e8f0"
+borderColor = "#1e293b"
+primaryColor = "#7c3aed"
+linkColor = "#38bdf8"
+codeBackgroundColor = "#060913"
+codeTextColor = "#38bdf8"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,23 @@
+======================================================================
+EDGE FOG LAB - RESUMEN DE METRICAS Y PRUEBAS EXPERIMENTALES
+Fecha de exportacion: 2026-12-02T17:44:21
+Modalidad: Simulacion multi-proceso en una sola computadora (sin hardware fisico)
+======================================================================
+Total eventos generados (Edge 01 + Edge 02) : 246
+Total eventos recibidos unicos en Fog      : 246
+Total mensajes recibidos en Fog (inc. dup) : 249
+UUID diferentes registrados en SQLite      : 246
+Total eventos duplicados interceptados     : 3
+Porcentaje de recepcion efectiva           : 100.0 %
+Latencia promedio emisor -> ACK            : 130.419 ms
+Latencia minima emisor -> ACK              : 28.807 ms
+Latencia maxima emisor -> ACK              : 589.615 ms
+Tiempo recuperacion ultimo corte           : 0.729 s
+Eventos pendientes actuales en colas Edge  : 0
+Duplicados registrados en auditoria        : 3
+Cortes de red registrados                  : 3
+
+Detalle de cortes de red:
+  - corte-3d7ade69: inicio=2026-12-02T17:43:56 fin=2026-12-02T17:44:07 drenados=11 rec=0.7293 s
+  - corte-7a14da92: inicio=2026-12-02T17:36:53 fin=2026-12-02T17:37:00 drenados=0 rec=None s
+  - corte-2d4c9b2b: inicio=2026-12-02T17:20:59 fin=2026-12-02T17:21:29 drenados=53 rec=1.8569 s

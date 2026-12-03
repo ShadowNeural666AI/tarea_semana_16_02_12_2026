@@ -1,0 +1,68 @@
+{
+  "fecha": "2026-12-02T17:21:35",
+  "broker": "aMQTT (Broker MQTT 3.1.1 local compatible con Paho MQTT)",
+  "escenario_1": {
+    "generados": 23,
+    "recibidos_unicos": 23,
+    "uuid_unicos": 23,
+    "duplicados": 0,
+    "porcentaje_recepcion": 100.0,
+    "latencia_promedio_ms": 62.525,
+    "latencia_min_ms": 30.576,
+    "latencia_max_ms": 99.821
+  },
+  "escenario_2": {
+    "corte_id": "corte-2d4c9b2b",
+    "duracion_programada_s": 30.0,
+    "eventos_generados_durante_corte": 44,
+    "cola_max_retenida": 43,
+    "recibidos_antes_corte": 23,
+    "recibidos_despues_recuperacion": 83,
+    "pendientes_tras_recuperacion": 0,
+    "tiempo_recuperacion_s": 1.8569,
+    "duplicados_tras_recuperacion": 0
+  },
+  "escenario_3": {
+    "mensaje": "Reenviado evento existente id=evt-mov-8c7ecb90d8 (EDGE-02).",
+    "evento_reenviado_id": "evt-mov-8c7ecb90d8",
+    "entradas_en_historial_para_uuid": 1,
+    "uuid_unicos_antes": 83,
+    "uuid_unicos_despues": 88,
+    "duplicados_antes": 0,
+    "duplicados_despues": 1,
+    "ultimo_duplicado": {
+      "seq": 1,
+      "evento_id": "evt-mov-8c7ecb90d8",
+      "origen": "EDGE-02",
+      "tipo": "movimiento",
+      "resultado": "REPOSO HORIZONTAL",
+      "intento_ts": 1796250093.2466698,
+      "detectado_en": "2026-12-02T17:21:33.246",
+      "motivo": "UUID ya registrado en Fog"
+    }
+  },
+  "metricas_globales": {
+    "total_generados": 88,
+    "total_recibidos": 88,
+    "total_mensajes_recibidos_fog": 89,
+    "uuid_unicos": 88,
+    "total_duplicados": 1,
+    "porcentaje_recepcion": 100.0,
+    "latencia_promedio_ms": 222.778,
+    "latencia_min_ms": 30.576,
+    "latencia_max_ms": 504.805,
+    "muestras_latencia": 88,
+    "tiempo_recuperacion_s": 1.857,
+    "tiempo_recuperacion_promedio_s": 1.857,
+    "total_cortes": 1,
+    "pendientes_edge01": 0,
+    "pendientes_edge02": 0,
+    "pendientes_total": 0
+  },
+  "archivos_csv": {
+    "eventos_generados": "C:\\Users\\Lab301pc04\\Downloads\\02_12_2026\\ejercicio4_edge_fog\\EDGE_FOG_LAB\\resultados\\eventos_generados.csv",
+    "eventos_recibidos": "C:\\Users\\Lab301pc04\\Downloads\\02_12_2026\\ejercicio4_edge_fog\\EDGE_FOG_LAB\\resultados\\eventos_recibidos.csv",
+    "metricas_red": "C:\\Users\\Lab301pc04\\Downloads\\02_12_2026\\ejercicio4_edge_fog\\EDGE_FOG_LAB\\resultados\\metricas_red.csv",
+    "resumen_pruebas": "C:\\Users\\Lab301pc04\\Downloads\\02_12_2026\\ejercicio4_edge_fog\\EDGE_FOG_LAB\\resultados\\resumen_pruebas.txt"
+  }
+}

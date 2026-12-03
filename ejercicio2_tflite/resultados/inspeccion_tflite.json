@@ -1,0 +1,81 @@
+{
+  "float32": {
+    "archivo": "modelo_float32.tflite",
+    "ruta": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\modelos\\modelo_float32.tflite",
+    "tamano_bytes": 329400,
+    "tamano_kib": 321.68,
+    "entrada": {
+      "nombre": "serving_default_imagen_rgb:0",
+      "forma": [
+        1,
+        96,
+        96,
+        3
+      ],
+      "dtype": "float32",
+      "escala": 0.0,
+      "punto_cero": 0
+    },
+    "salida": {
+      "nombre": "StatefulPartitionedCall_1:0",
+      "forma": [
+        1,
+        3
+      ],
+      "dtype": "float32",
+      "escala": 0.0,
+      "punto_cero": 0
+    },
+    "verificacion_inferencia": {
+      "estado": "OK",
+      "clase_real_muestra": "LIBRE",
+      "clase_predicha_muestra": "LIBRE",
+      "probabilidades": {
+        "LIBRE": 0.9597,
+        "OCUPADO": 0.0126,
+        "MANTENIMIENTO": 0.0277
+      },
+      "suma_probabilidades": 1.0
+    }
+  },
+  "int8": {
+    "archivo": "modelo_int8.tflite",
+    "ruta": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\modelos\\modelo_int8.tflite",
+    "tamano_bytes": 93416,
+    "tamano_kib": 91.23,
+    "entrada": {
+      "nombre": "serving_default_imagen_rgb:0",
+      "forma": [
+        1,
+        96,
+        96,
+        3
+      ],
+      "dtype": "int8",
+      "escala": 0.003921568859368563,
+      "punto_cero": -128
+    },
+    "salida": {
+      "nombre": "StatefulPartitionedCall_1:0",
+      "forma": [
+        1,
+        3
+      ],
+      "dtype": "int8",
+      "escala": 0.00390625,
+      "punto_cero": -128
+    },
+    "muestras_calibracion": 120,
+    "verificacion_inferencia": {
+      "estado": "OK",
+      "clase_real_muestra": "LIBRE",
+      "clase_predicha_muestra": "LIBRE",
+      "probabilidades": {
+        "LIBRE": 0.9609,
+        "OCUPADO": 0.0117,
+        "MANTENIMIENTO": 0.0273
+      },
+      "suma_probabilidades": 1.0
+    }
+  }
+}

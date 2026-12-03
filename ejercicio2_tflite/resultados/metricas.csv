@@ -1,0 +1,4 @@
+Modelo,Tamano_KiB,Aciertos,Imagenes_Evaluadas,Precision_Porcentaje,Tiempo_Medio_ms,Tiempo_Min_ms,Tiempo_Max_ms,Cumple_Tamano_256KiB,Cumple_Latencia_100ms,Cumple_Presupuesto_Completo
+TensorFlow / Keras,1004.13,58,60,96.67,656.735,645.375,680.503,No,No,No
+TFLite Float32,321.68,58,60,96.67,2.968,2.738,4.561,No,Sí,No
+TFLite INT8,91.23,58,60,96.67,2.499,2.237,3.935,Sí,Sí,Sí

@@ -1,0 +1,14 @@
+metrica,valor,unidad,tipo_dato
+total_eventos_generados,246,eventos,MEDIDO_SIMULACION
+total_eventos_recibidos_unicos,246,eventos,MEDIDO_SIMULACION
+total_mensajes_recibidos_fog,249,mensajes,MEDIDO_SIMULACION
+uuid_diferentes_registrados,246,uuids,MEDIDO_SIMULACION
+total_eventos_duplicados,3,eventos,MEDIDO_SIMULACION
+porcentaje_recepcion,100.0,%,MEDIDO_SIMULACION
+latencia_promedio_ms,130.419,ms,MEDIDO_EMISOR_ACK
+latencia_minima_ms,28.807,ms,MEDIDO_EMISOR_ACK
+latencia_maxima_ms,589.615,ms,MEDIDO_EMISOR_ACK
+tiempo_recuperacion_ultimo_corte_s,0.729,s,MEDIDO_SIMULACION
+tiempo_recuperacion_promedio_s,1.293,s,MEDIDO_SIMULACION
+cortes_registrados,3,eventos_corte,SIMULADO_RED
+pendientes_actuales_edge,0,eventos,MEDIDO_SIMULACION

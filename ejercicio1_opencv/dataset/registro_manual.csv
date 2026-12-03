@@ -1,0 +1,49 @@
+﻿fotografia,categoria,puesto,estado_esperado,descripcion
+img_01_frontal.png,Frontal,P01,LIBRE,Vista frontal estándar con iluminación uniforme de laboratorio.
+img_01_frontal.png,Frontal,P02,OCUPADO,Vista frontal estándar con iluminación uniforme de laboratorio.
+img_01_frontal.png,Frontal,P03,MANTENIMIENTO,Vista frontal estándar con iluminación uniforme de laboratorio.
+img_01_frontal.png,Frontal,P04,LIBRE,Vista frontal estándar con iluminación uniforme de laboratorio.
+img_02_frontal.png,Frontal,P01,OCUPADO,Vista frontal con ligera rotación de cámara y variación cromática.
+img_02_frontal.png,Frontal,P02,LIBRE,Vista frontal con ligera rotación de cámara y variación cromática.
+img_02_frontal.png,Frontal,P03,OCUPADO,Vista frontal con ligera rotación de cámara y variación cromática.
+img_02_frontal.png,Frontal,P04,MANTENIMIENTO,Vista frontal con ligera rotación de cámara y variación cromática.
+img_03_frontal.png,Frontal,P01,MANTENIMIENTO,Vista frontal con puesto P02 sin tarjeta (SIN SEÑAL).
+img_03_frontal.png,Frontal,P02,SIN SEÑAL,Vista frontal con puesto P02 sin tarjeta (SIN SEÑAL).
+img_03_frontal.png,Frontal,P03,LIBRE,Vista frontal con puesto P02 sin tarjeta (SIN SEÑAL).
+img_03_frontal.png,Frontal,P04,OCUPADO,Vista frontal con puesto P02 sin tarjeta (SIN SEÑAL).
+img_04_frontal.png,Frontal,P01,LIBRE,Vista frontal con puesto P03 sin tarjeta (SIN SEÑAL).
+img_04_frontal.png,Frontal,P02,MANTENIMIENTO,Vista frontal con puesto P03 sin tarjeta (SIN SEÑAL).
+img_04_frontal.png,Frontal,P03,SIN SEÑAL,Vista frontal con puesto P03 sin tarjeta (SIN SEÑAL).
+img_04_frontal.png,Frontal,P04,OCUPADO,Vista frontal con puesto P03 sin tarjeta (SIN SEÑAL).
+img_05_oblicua.png,Oblicua,P01,OCUPADO,Toma oblicua desde el lateral izquierdo (~32 grados).
+img_05_oblicua.png,Oblicua,P02,MANTENIMIENTO,Toma oblicua desde el lateral izquierdo (~32 grados).
+img_05_oblicua.png,Oblicua,P03,LIBRE,Toma oblicua desde el lateral izquierdo (~32 grados).
+img_05_oblicua.png,Oblicua,P04,LIBRE,Toma oblicua desde el lateral izquierdo (~32 grados).
+img_06_oblicua.png,Oblicua,P01,LIBRE,Toma oblicua desde el lateral derecho con ángulo picado.
+img_06_oblicua.png,Oblicua,P02,OCUPADO,Toma oblicua desde el lateral derecho con ángulo picado.
+img_06_oblicua.png,Oblicua,P03,MANTENIMIENTO,Toma oblicua desde el lateral derecho con ángulo picado.
+img_06_oblicua.png,Oblicua,P04,OCUPADO,Toma oblicua desde el lateral derecho con ángulo picado.
+img_07_oblicua.png,Oblicua,P01,SIN SEÑAL,Toma oblicua pronunciada con puesto P01 sin tarjeta.
+img_07_oblicua.png,Oblicua,P02,LIBRE,Toma oblicua pronunciada con puesto P01 sin tarjeta.
+img_07_oblicua.png,Oblicua,P03,OCUPADO,Toma oblicua pronunciada con puesto P01 sin tarjeta.
+img_07_oblicua.png,Oblicua,P04,MANTENIMIENTO,Toma oblicua pronunciada con puesto P01 sin tarjeta.
+img_08_oblicua.png,Oblicua,P01,MANTENIMIENTO,Toma oblicua en perspectiva elevada con puesto P04 sin tarjeta.
+img_08_oblicua.png,Oblicua,P02,OCUPADO,Toma oblicua en perspectiva elevada con puesto P04 sin tarjeta.
+img_08_oblicua.png,Oblicua,P03,LIBRE,Toma oblicua en perspectiva elevada con puesto P04 sin tarjeta.
+img_08_oblicua.png,Oblicua,P04,SIN SEÑAL,Toma oblicua en perspectiva elevada con puesto P04 sin tarjeta.
+img_09_iluminacion.png,Iluminacion,P01,LIBRE,Baja iluminación ambiental (penumbra) en mesa de laboratorio.
+img_09_iluminacion.png,Iluminacion,P02,OCUPADO,Baja iluminación ambiental (penumbra) en mesa de laboratorio.
+img_09_iluminacion.png,Iluminacion,P03,LIBRE,Baja iluminación ambiental (penumbra) en mesa de laboratorio.
+img_09_iluminacion.png,Iluminacion,P04,MANTENIMIENTO,Baja iluminación ambiental (penumbra) en mesa de laboratorio.
+img_10_iluminacion.png,Iluminacion,P01,OCUPADO,Iluminación cálida intensa (tungsteno) con brillo especular.
+img_10_iluminacion.png,Iluminacion,P02,MANTENIMIENTO,Iluminación cálida intensa (tungsteno) con brillo especular.
+img_10_iluminacion.png,Iluminacion,P03,OCUPADO,Iluminación cálida intensa (tungsteno) con brillo especular.
+img_10_iluminacion.png,Iluminacion,P04,LIBRE,Iluminación cálida intensa (tungsteno) con brillo especular.
+img_11_iluminacion.png,Iluminacion,P01,MANTENIMIENTO,Sombra diagonal marcada con puesto P03 sin tarjeta.
+img_11_iluminacion.png,Iluminacion,P02,LIBRE,Sombra diagonal marcada con puesto P03 sin tarjeta.
+img_11_iluminacion.png,Iluminacion,P03,SIN SEÑAL,Sombra diagonal marcada con puesto P03 sin tarjeta.
+img_11_iluminacion.png,Iluminacion,P04,OCUPADO,Sombra diagonal marcada con puesto P03 sin tarjeta.
+img_12_iluminacion.png,Iluminacion,P01,LIBRE,"Iluminación mixta: ángulo oblicuo suave, subexposición lateral y tinte frío."
+img_12_iluminacion.png,Iluminacion,P02,LIBRE,"Iluminación mixta: ángulo oblicuo suave, subexposición lateral y tinte frío."
+img_12_iluminacion.png,Iluminacion,P03,MANTENIMIENTO,"Iluminación mixta: ángulo oblicuo suave, subexposición lateral y tinte frío."
+img_12_iluminacion.png,Iluminacion,P04,OCUPADO,"Iluminación mixta: ángulo oblicuo suave, subexposición lateral y tinte frío."

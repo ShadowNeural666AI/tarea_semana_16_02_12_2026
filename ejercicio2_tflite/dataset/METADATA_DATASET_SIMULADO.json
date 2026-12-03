@@ -1,0 +1,67 @@
+{
+  "proyecto": "VISION TFLITE LAB",
+  "tipo_dataset": "DATASET SIMULADO (Imágenes sintéticas generadas con Python y OpenCV)",
+  "fecha_generacion": "2026-12-02T17:49:24",
+  "semilla": 42,
+  "resolucion_generada": "224x224",
+  "imagenes_por_clase_y_sesion": 20,
+  "total_imagenes": 240,
+  "clases": {
+    "LIBRE": 0,
+    "OCUPADO": 1,
+    "MANTENIMIENTO": 2
+  },
+  "variaciones_aplicadas": [
+    "Iluminación direccional y temperatura de color por sesión",
+    "Sombras proyectadas y sombras cruzadas externas",
+    "Rotación 2D aleatoria (-28° a +28°)",
+    "Transformación de perspectiva homográfica",
+    "Variación de tamaño y posición de la tarjeta",
+    "Fondos procedurales de laboratorio (madera, pizarra, melamina, tapete ESD)",
+    "Ruido visual del sensor, desenfoque óptico y viñeteo",
+    "Variación de tonalidad HSV y brillo especular plástico"
+  ],
+  "sesiones": {
+    "sesion_01": {
+      "rol": "Entrenamiento",
+      "iluminacion": "Fluorescente neutra de laboratorio",
+      "conteo_por_clase": {
+        "LIBRE": 20,
+        "OCUPADO": 20,
+        "MANTENIMIENTO": 20
+      },
+      "total_sesion": 60
+    },
+    "sesion_02": {
+      "rol": "Entrenamiento",
+      "iluminacion": "Luz cálida lateral con reflejo especular",
+      "conteo_por_clase": {
+        "LIBRE": 20,
+        "OCUPADO": 20,
+        "MANTENIMIENTO": 20
+      },
+      "total_sesion": 60
+    },
+    "sesion_03": {
+      "rol": "Validación",
+      "iluminacion": "Ambiente tenue con temperatura fría y grano ISO",
+      "conteo_por_clase": {
+        "LIBRE": 20,
+        "OCUPADO": 20,
+        "MANTENIMIENTO": 20
+      },
+      "total_sesion": 60
+    },
+    "sesion_04": {
+      "rol": "Pruebas (evaluación final aislada)",
+      "iluminacion": "Condiciones mixtas adversas, sombras cruzadas y perspectiva",
+      "conteo_por_clase": {
+        "LIBRE": 20,
+        "OCUPADO": 20,
+        "MANTENIMIENTO": 20
+      },
+      "total_sesion": 60
+    }
+  },
+  "ruta_evidencia_collage": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\evidencias\\dataset.png"
+}

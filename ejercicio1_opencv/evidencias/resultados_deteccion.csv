@@ -1,0 +1,97 @@
+﻿configuracion,fotografia,categoria,puesto,estado_esperado,estado_detectado,acierto,area_px
+Configuración A,img_01_frontal.png,Frontal,P01,LIBRE,LIBRE,True,28938.5
+Configuración B,img_01_frontal.png,Frontal,P01,LIBRE,LIBRE,True,28463.0
+Configuración A,img_01_frontal.png,Frontal,P02,OCUPADO,OCUPADO,True,29041.0
+Configuración B,img_01_frontal.png,Frontal,P02,OCUPADO,OCUPADO,True,28570.0
+Configuración A,img_01_frontal.png,Frontal,P03,MANTENIMIENTO,MANTENIMIENTO,True,29072.0
+Configuración B,img_01_frontal.png,Frontal,P03,MANTENIMIENTO,MANTENIMIENTO,True,28516.5
+Configuración A,img_01_frontal.png,Frontal,P04,LIBRE,LIBRE,True,29020.5
+Configuración B,img_01_frontal.png,Frontal,P04,LIBRE,LIBRE,True,28539.5
+Configuración A,img_02_frontal.png,Frontal,P01,OCUPADO,OCUPADO,True,27657.0
+Configuración B,img_02_frontal.png,Frontal,P01,OCUPADO,OCUPADO,True,28156.0
+Configuración A,img_02_frontal.png,Frontal,P02,LIBRE,LIBRE,True,27983.0
+Configuración B,img_02_frontal.png,Frontal,P02,LIBRE,LIBRE,True,28602.5
+Configuración A,img_02_frontal.png,Frontal,P03,OCUPADO,OCUPADO,True,27944.0
+Configuración B,img_02_frontal.png,Frontal,P03,OCUPADO,OCUPADO,True,28632.0
+Configuración A,img_02_frontal.png,Frontal,P04,MANTENIMIENTO,MANTENIMIENTO,True,28039.5
+Configuración B,img_02_frontal.png,Frontal,P04,MANTENIMIENTO,MANTENIMIENTO,True,28798.0
+Configuración A,img_03_frontal.png,Frontal,P01,MANTENIMIENTO,MANTENIMIENTO,True,29047.5
+Configuración B,img_03_frontal.png,Frontal,P01,MANTENIMIENTO,MANTENIMIENTO,True,28475.0
+Configuración A,img_03_frontal.png,Frontal,P02,SIN SEÑAL,SIN SEÑAL,True,0.0
+Configuración B,img_03_frontal.png,Frontal,P02,SIN SEÑAL,SIN SEÑAL,True,0.0
+Configuración A,img_03_frontal.png,Frontal,P03,LIBRE,LIBRE,True,28999.0
+Configuración B,img_03_frontal.png,Frontal,P03,LIBRE,LIBRE,True,28605.5
+Configuración A,img_03_frontal.png,Frontal,P04,OCUPADO,OCUPADO,True,28983.5
+Configuración B,img_03_frontal.png,Frontal,P04,OCUPADO,OCUPADO,True,28663.0
+Configuración A,img_04_frontal.png,Frontal,P01,LIBRE,LIBRE,True,28666.0
+Configuración B,img_04_frontal.png,Frontal,P01,LIBRE,LIBRE,True,25653.5
+Configuración A,img_04_frontal.png,Frontal,P02,MANTENIMIENTO,MANTENIMIENTO,True,28781.5
+Configuración B,img_04_frontal.png,Frontal,P02,MANTENIMIENTO,MANTENIMIENTO,True,26691.5
+Configuración A,img_04_frontal.png,Frontal,P03,SIN SEÑAL,SIN SEÑAL,True,0.0
+Configuración B,img_04_frontal.png,Frontal,P03,SIN SEÑAL,SIN SEÑAL,True,0.0
+Configuración A,img_04_frontal.png,Frontal,P04,OCUPADO,OCUPADO,True,28395.5
+Configuración B,img_04_frontal.png,Frontal,P04,OCUPADO,OCUPADO,True,28580.5
+Configuración A,img_05_oblicua.png,Oblicua,P01,OCUPADO,OCUPADO,True,40664.0
+Configuración B,img_05_oblicua.png,Oblicua,P01,OCUPADO,OCUPADO,True,28710.5
+Configuración A,img_05_oblicua.png,Oblicua,P02,MANTENIMIENTO,MANTENIMIENTO,True,24719.0
+Configuración B,img_05_oblicua.png,Oblicua,P02,MANTENIMIENTO,MANTENIMIENTO,True,28475.0
+Configuración A,img_05_oblicua.png,Oblicua,P03,LIBRE,LIBRE,True,16180.0
+Configuración B,img_05_oblicua.png,Oblicua,P03,LIBRE,LIBRE,True,28323.0
+Configuración A,img_05_oblicua.png,Oblicua,P04,LIBRE,SIN SEÑAL,False,0.0
+Configuración B,img_05_oblicua.png,Oblicua,P04,LIBRE,LIBRE,True,27857.5
+Configuración A,img_06_oblicua.png,Oblicua,P01,LIBRE,SIN SEÑAL,False,0.0
+Configuración B,img_06_oblicua.png,Oblicua,P01,LIBRE,LIBRE,True,28254.0
+Configuración A,img_06_oblicua.png,Oblicua,P02,OCUPADO,OCUPADO,True,18693.5
+Configuración B,img_06_oblicua.png,Oblicua,P02,OCUPADO,OCUPADO,True,28415.0
+Configuración A,img_06_oblicua.png,Oblicua,P03,MANTENIMIENTO,MANTENIMIENTO,True,27119.5
+Configuración B,img_06_oblicua.png,Oblicua,P03,MANTENIMIENTO,MANTENIMIENTO,True,28501.5
+Configuración A,img_06_oblicua.png,Oblicua,P04,OCUPADO,OCUPADO,True,41757.5
+Configuración B,img_06_oblicua.png,Oblicua,P04,OCUPADO,OCUPADO,True,28672.5
+Configuración A,img_07_oblicua.png,Oblicua,P01,SIN SEÑAL,SIN SEÑAL,True,0.0
+Configuración B,img_07_oblicua.png,Oblicua,P01,SIN SEÑAL,SIN SEÑAL,True,0.0
+Configuración A,img_07_oblicua.png,Oblicua,P02,LIBRE,LIBRE,True,24138.0
+Configuración B,img_07_oblicua.png,Oblicua,P02,LIBRE,LIBRE,True,28491.0
+Configuración A,img_07_oblicua.png,Oblicua,P03,OCUPADO,OCUPADO,True,13803.0
+Configuración B,img_07_oblicua.png,Oblicua,P03,OCUPADO,OCUPADO,True,28206.0
+Configuración A,img_07_oblicua.png,Oblicua,P04,MANTENIMIENTO,SIN SEÑAL,False,0.0
+Configuración B,img_07_oblicua.png,Oblicua,P04,MANTENIMIENTO,MANTENIMIENTO,True,27835.0
+Configuración A,img_08_oblicua.png,Oblicua,P01,MANTENIMIENTO,MANTENIMIENTO,True,37098.5
+Configuración B,img_08_oblicua.png,Oblicua,P01,MANTENIMIENTO,MANTENIMIENTO,True,24614.0
+Configuración A,img_08_oblicua.png,Oblicua,P02,OCUPADO,OCUPADO,True,36972.0
+Configuración B,img_08_oblicua.png,Oblicua,P02,OCUPADO,OCUPADO,True,24870.0
+Configuración A,img_08_oblicua.png,Oblicua,P03,LIBRE,LIBRE,True,36342.5
+Configuración B,img_08_oblicua.png,Oblicua,P03,LIBRE,LIBRE,True,23549.0
+Configuración A,img_08_oblicua.png,Oblicua,P04,SIN SEÑAL,SIN SEÑAL,True,0.0
+Configuración B,img_08_oblicua.png,Oblicua,P04,SIN SEÑAL,SIN SEÑAL,True,0.0
+Configuración A,img_09_iluminacion.png,Iluminacion,P01,LIBRE,SIN SEÑAL,False,0.0
+Configuración B,img_09_iluminacion.png,Iluminacion,P01,LIBRE,LIBRE,True,21825.0
+Configuración A,img_09_iluminacion.png,Iluminacion,P02,OCUPADO,SIN SEÑAL,False,0.0
+Configuración B,img_09_iluminacion.png,Iluminacion,P02,OCUPADO,OCUPADO,True,22025.0
+Configuración A,img_09_iluminacion.png,Iluminacion,P03,LIBRE,LIBRE,True,15269.5
+Configuración B,img_09_iluminacion.png,Iluminacion,P03,LIBRE,LIBRE,True,21651.0
+Configuración A,img_09_iluminacion.png,Iluminacion,P04,MANTENIMIENTO,MANTENIMIENTO,True,9256.0
+Configuración B,img_09_iluminacion.png,Iluminacion,P04,MANTENIMIENTO,MANTENIMIENTO,True,24537.0
+Configuración A,img_10_iluminacion.png,Iluminacion,P01,OCUPADO,OCUPADO,True,28512.0
+Configuración B,img_10_iluminacion.png,Iluminacion,P01,OCUPADO,OCUPADO,True,28028.5
+Configuración A,img_10_iluminacion.png,Iluminacion,P02,MANTENIMIENTO,MANTENIMIENTO,True,28785.0
+Configuración B,img_10_iluminacion.png,Iluminacion,P02,MANTENIMIENTO,MANTENIMIENTO,True,28030.5
+Configuración A,img_10_iluminacion.png,Iluminacion,P03,OCUPADO,MANTENIMIENTO,False,123444.0
+Configuración B,img_10_iluminacion.png,Iluminacion,P03,OCUPADO,OCUPADO,True,28416.5
+Configuración A,img_10_iluminacion.png,Iluminacion,P04,LIBRE,LIBRE,True,28958.5
+Configuración B,img_10_iluminacion.png,Iluminacion,P04,LIBRE,LIBRE,True,28552.5
+Configuración A,img_11_iluminacion.png,Iluminacion,P01,MANTENIMIENTO,MANTENIMIENTO,True,3548.0
+Configuración B,img_11_iluminacion.png,Iluminacion,P01,MANTENIMIENTO,SIN SEÑAL,False,0.0
+Configuración A,img_11_iluminacion.png,Iluminacion,P02,LIBRE,LIBRE,True,26453.5
+Configuración B,img_11_iluminacion.png,Iluminacion,P02,LIBRE,LIBRE,True,29881.5
+Configuración A,img_11_iluminacion.png,Iluminacion,P03,SIN SEÑAL,SIN SEÑAL,True,0.0
+Configuración B,img_11_iluminacion.png,Iluminacion,P03,SIN SEÑAL,SIN SEÑAL,True,0.0
+Configuración A,img_11_iluminacion.png,Iluminacion,P04,OCUPADO,OCUPADO,True,28000.5
+Configuración B,img_11_iluminacion.png,Iluminacion,P04,OCUPADO,OCUPADO,True,27877.0
+Configuración A,img_12_iluminacion.png,Iluminacion,P01,LIBRE,SIN SEÑAL,False,0.0
+Configuración B,img_12_iluminacion.png,Iluminacion,P01,LIBRE,LIBRE,True,28578.5
+Configuración A,img_12_iluminacion.png,Iluminacion,P02,LIBRE,LIBRE,True,36405.0
+Configuración B,img_12_iluminacion.png,Iluminacion,P02,LIBRE,LIBRE,True,29027.5
+Configuración A,img_12_iluminacion.png,Iluminacion,P03,MANTENIMIENTO,LIBRE,False,28807.5
+Configuración B,img_12_iluminacion.png,Iluminacion,P03,MANTENIMIENTO,MANTENIMIENTO,True,29423.5
+Configuración A,img_12_iluminacion.png,Iluminacion,P04,OCUPADO,OCUPADO,True,18552.0
+Configuración B,img_12_iluminacion.png,Iluminacion,P04,OCUPADO,OCUPADO,True,30048.0

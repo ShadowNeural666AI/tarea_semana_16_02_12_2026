@@ -1,0 +1,231 @@
+{
+  "equipo": {
+    "procesador": "Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz",
+    "arquitectura": "AMD64",
+    "nucleos_logicos": 8,
+    "ram_total_gib": 31.92,
+    "sistema_operativo": "Windows 11 (10.0.26200)",
+    "python_version": "3.14.7",
+    "tensorflow_version": "2.22.0",
+    "litert_version": "2.4.1",
+    "fecha_medicion": "2026-12-02T17:51:07"
+  },
+  "presupuesto": {
+    "tamano_max_kib": 256.0,
+    "latencia_max_ms": 100.0,
+    "modelos_que_cumplen_ambos": [
+      "TFLite INT8"
+    ],
+    "requirio_segunda_prueba": false,
+    "segunda_prueba_optimizada": null
+  },
+  "metricas": [
+    {
+      "Modelo": "TensorFlow / Keras",
+      "Tamano_KiB": 1004.13,
+      "Aciertos": 58,
+      "Imagenes_Evaluadas": 60,
+      "Precision_Porcentaje": 96.67,
+      "Tiempo_Medio_ms": 656.735,
+      "Tiempo_Min_ms": 645.375,
+      "Tiempo_Max_ms": 680.503,
+      "Cumple_Tamano_256KiB": "No",
+      "Cumple_Latencia_100ms": "No",
+      "Cumple_Presupuesto_Completo": "No"
+    },
+    {
+      "Modelo": "TFLite Float32",
+      "Tamano_KiB": 321.68,
+      "Aciertos": 58,
+      "Imagenes_Evaluadas": 60,
+      "Precision_Porcentaje": 96.67,
+      "Tiempo_Medio_ms": 2.968,
+      "Tiempo_Min_ms": 2.738,
+      "Tiempo_Max_ms": 4.561,
+      "Cumple_Tamano_256KiB": "No",
+      "Cumple_Latencia_100ms": "Sí",
+      "Cumple_Presupuesto_Completo": "No"
+    },
+    {
+      "Modelo": "TFLite INT8",
+      "Tamano_KiB": 91.23,
+      "Aciertos": 58,
+      "Imagenes_Evaluadas": 60,
+      "Precision_Porcentaje": 96.67,
+      "Tiempo_Medio_ms": 2.499,
+      "Tiempo_Min_ms": 2.237,
+      "Tiempo_Max_ms": 3.935,
+      "Cumple_Tamano_256KiB": "Sí",
+      "Cumple_Latencia_100ms": "Sí",
+      "Cumple_Presupuesto_Completo": "Sí"
+    }
+  ],
+  "inspeccion_tflite": {
+    "float32": {
+      "archivo": "modelo_float32.tflite",
+      "ruta": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\modelos\\modelo_float32.tflite",
+      "tamano_bytes": 329400,
+      "tamano_kib": 321.68,
+      "entrada": {
+        "nombre": "serving_default_imagen_rgb:0",
+        "forma": [
+          1,
+          96,
+          96,
+          3
+        ],
+        "dtype": "float32",
+        "escala": 0.0,
+        "punto_cero": 0
+      },
+      "salida": {
+        "nombre": "StatefulPartitionedCall_1:0",
+        "forma": [
+          1,
+          3
+        ],
+        "dtype": "float32",
+        "escala": 0.0,
+        "punto_cero": 0
+      }
+    },
+    "int8": {
+      "archivo": "modelo_int8.tflite",
+      "ruta": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\modelos\\modelo_int8.tflite",
+      "tamano_bytes": 93416,
+      "tamano_kib": 91.23,
+      "entrada": {
+        "nombre": "serving_default_imagen_rgb:0",
+        "forma": [
+          1,
+          96,
+          96,
+          3
+        ],
+        "dtype": "int8",
+        "escala": 0.003921568859368563,
+        "punto_cero": -128
+      },
+      "salida": {
+        "nombre": "StatefulPartitionedCall_1:0",
+        "forma": [
+          1,
+          3
+        ],
+        "dtype": "int8",
+        "escala": 0.00390625,
+        "punto_cero": -128
+      }
+    }
+  },
+  "reporte_por_clase": {
+    "TensorFlow / Keras": {
+      "LIBRE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "OCUPADO": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1-score": 0.95,
+        "support": 20.0
+      },
+      "MANTENIMIENTO": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1-score": 0.95,
+        "support": 20.0
+      },
+      "accuracy": 0.9666666666666667,
+      "macro avg": {
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9666666666666667,
+        "support": 60.0
+      },
+      "weighted avg": {
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9666666666666667,
+        "support": 60.0
+      }
+    },
+    "TFLite Float32": {
+      "LIBRE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "OCUPADO": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1-score": 0.95,
+        "support": 20.0
+      },
+      "MANTENIMIENTO": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1-score": 0.95,
+        "support": 20.0
+      },
+      "accuracy": 0.9666666666666667,
+      "macro avg": {
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9666666666666667,
+        "support": 60.0
+      },
+      "weighted avg": {
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9666666666666667,
+        "support": 60.0
+      }
+    },
+    "TFLite INT8": {
+      "LIBRE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "OCUPADO": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1-score": 0.95,
+        "support": 20.0
+      },
+      "MANTENIMIENTO": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1-score": 0.95,
+        "support": 20.0
+      },
+      "accuracy": 0.9666666666666667,
+      "macro avg": {
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9666666666666667,
+        "support": 60.0
+      },
+      "weighted avg": {
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9666666666666667,
+        "support": 60.0
+      }
+    }
+  },
+  "coincidencia_float32_int8_pct": 100.0,
+  "archivos": {
+    "metricas_csv": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\resultados\\metricas.csv",
+    "predicciones_csv": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\resultados\\predicciones.csv",
+    "matriz_confusion_png": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\resultados\\matriz_confusion.png",
+    "comparacion_modelos_png": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\resultados\\comparacion_modelos.png",
+    "evidencia_comparacion_png": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\evidencias\\comparacion.png",
+    "evidencia_clasificacion_png": "C:\\Users\\Lab301pc04\\Downloads\\2\\VISION_TFLITE_LAB\\evidencias\\clasificacion.png"
+  }
+}

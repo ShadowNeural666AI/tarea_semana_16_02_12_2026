@@ -1,0 +1,12 @@
+{
+  "fqbn": "arduino:mbed_nano:nano33ble",
+  "compilacion_exitosa": true,
+  "flash_usada_bytes": 187096,
+  "flash_pct": 19,
+  "flash_max_bytes": 983040,
+  "ram_usada_bytes": 67992,
+  "ram_pct": 25,
+  "ram_libre_bytes": 194152,
+  "ram_max_bytes": 262144,
+  "salida_completa": "﻿El Sketch usa 187096 bytes (19%) del espacio de almacenamiento de programa. El máximo es 983040 bytes.\nLas variables Globales usan 67992 bytes (25%) de la memoria dinámica, dejando 194152 bytes para las variables locales. El máximo es 262144 bytes."
+}
